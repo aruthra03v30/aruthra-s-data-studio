@@ -41,7 +41,7 @@ export function Nav({ onRecruiterMode }: { onRecruiterMode: () => void }) {
         scrolled ? "glass border-b" : "border-b border-transparent",
       )}
     >
-      <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-3.5 lg:px-8">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3.5 lg:px-8">
         <a href="#home" className="flex min-w-0 items-center gap-2.5">
           <span className="accent-bar grid h-9 w-9 shrink-0 place-items-center rounded-xl font-display text-sm font-bold text-primary-foreground">
             AV
