@@ -3,7 +3,7 @@ import { highlights, profile, stats } from "@/data/portfolio";
 import { Reveal, SectionHeading } from "@/components/Reveal";
 import { Counter } from "@/components/Counter";
 
-const icons = [GraduationCap, School, LineChart, Sparkles];
+const icons = [GraduationCap, School, LineChart, Sparkles] as const;
 
 export function About() {
   return (
@@ -16,7 +16,7 @@ export function About() {
 
       <div className="mt-12 grid gap-4 sm:grid-cols-2">
         {highlights.map((item, i) => {
-          const Icon = icons[i % icons.length];
+          const Icon = icons[i % icons.length]!;
           return (
             <Reveal key={item.title} delay={i * 80}>
               <article className="card-surface flex h-full items-start gap-4 p-6">
